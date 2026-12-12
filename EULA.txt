@@ -1,0 +1,126 @@
+Lexicontexta Studio 최종 사용자 사용권 계약서 (EULA)
+End-User License Agreement for Lexicontexta Studio
+
+시행일 / Effective Date: 2026-12-02
+저작권자 / Copyright Holder: Language-Games (언어-유희, 대한민국 개인사업자)
+공식 웹사이트 / Website: https://lexicontexta.com
+지원 및 문의 / Support: info@language-games.com
+배포 및 이슈 트래커 / Releases & Issues: https://github.com/ganzhiking/lexicontexta-studio
+
+========================================================================
+[한국어]
+========================================================================
+
+1. 사용권 부여 (License Grant)
+Language-Games(언어-유희, 이하 "권리자")는 사용자에게 데스크톱 애플리케이션
+"Lexicontexta Studio"(이하 "소프트웨어")를 비상업적 및 상업적 번역 업무
+목적으로 무료로 설치하여 사용할 수 있는 비독점적·양도 불가능한 사용권을
+부여합니다.
+
+2. 데이터 소유권 및 프라이버시 (Data Ownership & Privacy)
+- 사용자가 소프트웨어를 사용하여 작성·편집·보관하는 번역 프로젝트, 번역
+  메모리(TM), 용어집(Glossary) 및 결과 파일에 대한 모든 권리는 사용자에게
+  있습니다.
+- 소프트웨어는 기본적으로 로컬 퍼스트(Local-First) 방식으로 동작하며,
+  프로젝트·TM·용어집은 사용자의 기기 내 지정된 작업 폴더에만 저장됩니다.
+- 다음 선택 기능을 사용자가 직접 실행하거나 활성화한 경우에만 해당 외부
+  서비스로 통신합니다:
+  (1) Lexicontexta AI 브리지 (https://lexicontexta.com) — 유료 크레딧 기반 AI 기능
+  (2) GitHub 원격 협업 동기화 (https://github.com, https://api.github.com)
+  (3) Hunspell 맞춤법 사전 다운로드 (https://raw.githubusercontent.com/LibreOffice/dictionaries)
+  (4) 사용자가 직접 연 웹 참고자료/모바일 웹뷰 (https://)
+  (5) 앱 업데이트 확인 및 설치 (https://github.com/ganzhiking/lexicontexta-studio/releases — 버전 정보만 조회하며 사용자·번역 데이터는 전송하지 않습니다)
+- 로컬 LanguageTool 연동은 사용자 기기 내부(127.0.0.1 / localhost)로만
+  통신합니다.
+
+3. 제한 사항 (Restrictions)
+사용자는 관련 법령이 명시적으로 허용하는 범위를 제외하고 다음 행위를 할 수
+없습니다:
+- 소프트웨어의 무단 재배포, 재판매, 대여, 임대 또는 2차 라이선스 부여
+- 소프트웨어의 바이너리에 대한 무단 역설계(리버스 엔지니어링), 디컴파일
+  또는 저작권·상표 표시 제거
+
+4. 공개 베타 및 보증의 부인 (Public Beta & Disclaimer of Warranty)
+본 소프트웨어(v0.1.0 공개 베타 포함)는 "있는 그대로(AS IS)" 제공됩니다.
+권리자는 상품성, 특정 목적에의 적합성, 무오류성 또는 데이터 손실 방지에
+대한 명시적·묵시적 보증을 하지 않습니다. 중요한 번역 파일과 원본 자산은
+반드시 별도로 백업하여 사용하시기 바랍니다.
+
+5. 책임의 제한 (Limitation of Liability)
+관련 법령이 허용하는 최대 범위 내에서, 권리자는 소프트웨어의 사용 또는
+사용 불능으로 인해 발생하는 직접적·간접적·부수적·결과적 손해(데이터
+손실, 영업 손실 포함)에 대해 책임을 지지 않습니다.
+
+6. 선택 유료 서비스 (Optional Paid Services)
+로컬 CAT 편집·TM·용어집·QA·내보내기 기능은 무료로 제공됩니다.
+Lexicontexta 웹 서비스의 AI 번역·LQA 등 크레딧 기반 기능은 별도의
+Lexicontexta 이용약관 및 과금 정책을 따릅니다.
+
+7. 오픈소스 구성요소 (Third-Party Open-Source Components)
+본 소프트웨어는 제3자 오픈소스 라이브러리를 포함합니다. 각 구성요소의
+라이선스 및 고지 사항은 함께 제공되는 THIRD-PARTY-NOTICES.md 및 앱 내
+"앱 정보 → 오픈소스 라이선스 고지"에서 확인할 수 있습니다.
+
+8. 준거법 및 문의 (Governing Law & Contact)
+본 계약은 대한민국 법률을 준거법으로 합니다.
+문의: info@language-games.com
+
+========================================================================
+[English]
+========================================================================
+
+1. License Grant
+Language-Games (Sole Proprietorship, Republic of Korea; "Licensor")
+grants you a free, non-exclusive, non-transferable license to install
+and use the desktop application "Lexicontexta Studio" ("Software") for
+personal or commercial translation work.
+
+2. Data Ownership & Privacy
+- You retain 100% ownership of all translation projects, Translation
+  Memories (TM), glossaries, and exported files created or edited with
+  the Software.
+- The Software is local-first: projects, TMs, and glossaries are stored
+  only in your chosen local working folder on your device.
+- External network requests occur only when you explicitly invoke or
+  enable optional features:
+  (1) Lexicontexta AI Bridge (https://lexicontexta.com)
+  (2) GitHub remote collaboration sync (https://github.com, https://api.github.com)
+  (3) Opt-in Hunspell dictionary download (LibreOffice dictionaries on GitHub)
+  (4) User-opened HTTPS web reference panels
+  (5) App update checks and downloads via GitHub Releases (checks release metadata only; transmits no personal or translation data)
+- Local LanguageTool integration communicates strictly over localhost /
+  127.0.0.1 on your device.
+
+3. Restrictions
+Except as permitted by applicable law, you may not:
+- Redistribute, resell, rent, lease, or sublicense the Software without
+  prior written permission from Licensor.
+- Reverse engineer, decompile, or remove copyright/trademark notices
+  from the Software binaries.
+
+4. Public Beta & Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NON-INFRINGEMENT. ALWAYS MAINTAIN INDEPENDENT
+BACKUPS OF IMPORTANT SOURCE AND TRANSLATION FILES.
+
+5. Limitation of Liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR SHALL NOT
+BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, OR
+CONSEQUENTIAL DAMAGES (INCLUDING DATA LOSS OR LOST PROFITS) ARISING OUT
+OF THE USE OR INABILITY TO USE THE SOFTWARE.
+
+6. Optional Paid Services
+Local CAT editing, TM, glossary, QA, and standard export features are
+provided free of charge. Optional cloud AI translation and LQA features
+via Lexicontexta are governed by Lexicontexta's separate Terms of
+Service and credit pricing.
+
+7. Third-Party Open-Source Components
+This Software includes third-party open-source components. License
+texts and attributions are provided in THIRD-PARTY-NOTICES.md and
+inside the app under "About → Open-Source Notices".
+
+8. Governing Law & Contact
+This Agreement is governed by the laws of the Republic of Korea.
+Contact: info@language-games.com
